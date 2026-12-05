@@ -1,0 +1,16 @@
+Date,Product,Category,Region,Salesperson,Units_Sold,Unit_Price,Total_Sales
+2025-01-05,Laptop,Electronics,Nairobi,Faith,5,85000,425000
+2025-01-07,Mouse,Electronics,Nairobi,John,20,1500,30000
+2025-01-10,Printer,Electronics,Mombasa,Mary,3,25000,75000
+2025-01-12,Desk,Furniture,Nairobi,Peter,4,12000,48000
+2025-01-15,Laptop,Electronics,Kisumu,Faith,2,85000,170000
+2025-01-18,Chair,Furniture,Mombasa,John,10,4500,45000
+2025-01-20,Mouse,Electronics,Nairobi,Mary,15,1500,22500
+2025-01-22,Monitor,Electronics,Nairobi,Faith,6,20000,120000
+2025-01-25,Laptop,Electronics,Mombasa,Peter,3,85000,255000
+2025-01-28,Desk,Furniture,Kisumu,Mary,2,12000,24000
+2025-02-02,Printer,Electronics,Nairobi,Faith,4,25000,100000
+2025-02-05,Chair,Furniture,Nairobi,John,8,4500,36000
+2025-02-08,Mouse,Electronics,Mombasa,Peter,25,1500,37500
+2025-02-10,Laptop,Electronics,Nairobi,Mary,4,85000,340000
+2025-02-12,Monitor,Electronics,Kisumu,Faith,3,20000,60000
